@@ -1,0 +1,6 @@
+{
+  "version": "3.14.2",
+  "notes": "Updates now come from this public builds repo, so Check for updates works without any setup.",
+  "zip": "Grippy-3.14.2-portable.zip",
+  "sha256": "39b61cc33610701088b6388690913c15ece51d791c2f39b9064b3fc0b5363785"
+}
