@@ -1,6 +1,6 @@
 {
-  "version": "3.14.2",
-  "notes": "Updates now come from this public builds repo, so Check for updates works without any setup.",
-  "zip": "Grippy-3.14.2-portable.zip",
-  "sha256": "39b61cc33610701088b6388690913c15ece51d791c2f39b9064b3fc0b5363785"
+  "version": "3.14.3",
+  "notes": "Semibold text (headings, names, buttons) now uses Segoe UI's real Semibold instead of Bold, and dialogs use the Windows 11 font.",
+  "zip": "Grippy-3.14.3-portable.zip",
+  "sha256": "40d9a34caa17f39eea05d9834f6fec245463fce135b0c666c9604bdb05b6cea6"
 }
