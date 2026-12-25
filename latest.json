@@ -1,6 +1,6 @@
 {
-  "version": "3.14.3",
-  "notes": "Semibold text (headings, names, buttons) now uses Segoe UI's real Semibold instead of Bold, and dialogs use the Windows 11 font.",
-  "zip": "Grippy-3.14.3-portable.zip",
-  "sha256": "40d9a34caa17f39eea05d9834f6fec245463fce135b0c666c9604bdb05b6cea6"
+  "version": "3.15.0",
+  "notes": "Your shortcuts and games are now safe if the disk is full, settings.ini is damaged or you start fresh over an older copy. The DualSense works over Bluetooth. Grippy uses far less CPU while its window is open. Fixes Undo, Edit and Resume on the Shortcuts tab.",
+  "zip": "Grippy-3.15.0-portable.zip",
+  "sha256": "dd6461405ff7a76baf9b01d315ce6622d456ca27e31bdba05e0b7ff30df8d4c9"
 }
