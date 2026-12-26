@@ -2,7 +2,7 @@
 
 A test build of Grippy, rewritten in Rust. Keep using the normal Grippy, which is on the [main branch](https://github.com/EeK9X/Grippy-builds/tree/main) and never updates to this one.
 
-**[Download 3.15.1-rust.1](https://github.com/EeK9X/Grippy-builds/raw/rust-builds/Grippy-Rust-3.15.1-rust.1-portable.zip)** for Windows 10 and 11
+**[Download 3.15.1-rust.2](https://github.com/EeK9X/Grippy-builds/raw/rust-builds/Grippy-Rust-3.15.1-rust.2-portable.zip)** for Windows 10 and 11
 
 It has passed its automated tests, but nobody has used it on a real PC yet.
 

@@ -1,6 +1,6 @@
 {
-  "version": "3.15.1-rust.1",
-  "notes": "Matches Grippy 3.15.1. A settings copy on a drive that isn't connected is never replaced by default settings. Started next to another program's Data folder, the preview says so and changes nothing. A game's shortcuts come back after Ctrl+Alt+Del.",
-  "zip": "Grippy-Rust-3.15.1-rust.1-portable.zip",
-  "sha256": "a5d888b142393fa931aee4ae58f9c9da483bab9ae8aceeeb18dccfdc52fef9c2"
+  "version": "3.15.1-rust.2",
+  "notes": "Fixes a crash while dragging a scroll bar, recording keys such as Ctrl + K after a key Grippy can't press, and a maximized window on very wide screens. A settings file changed by hand is read even if another program held it.",
+  "zip": "Grippy-Rust-3.15.1-rust.2-portable.zip",
+  "sha256": "e4ac81ef66a7163ca8e2684cab7b3c08a2daccd8f719280a93fb495bdfbb83fd"
 }
