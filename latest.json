@@ -1,0 +1,6 @@
+{
+  "version": "3.15.0-rust.1",
+  "notes": "First preview of Grippy rewritten in Rust. Keep your normal Grippy; this one runs next to it.",
+  "zip": "Grippy-Rust-3.15.0-rust.1-portable.zip",
+  "sha256": "0a2dcc4cfae395ca0f96a39b83841984e2b0d9edf8017ac420105c4b13da44a7"
+}
