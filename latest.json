@@ -1,6 +1,6 @@
 {
-  "version": "3.15.0-rust.1",
-  "notes": "First preview of Grippy rewritten in Rust. Keep your normal Grippy; this one runs next to it.",
-  "zip": "Grippy-Rust-3.15.0-rust.1-portable.zip",
-  "sha256": "0a2dcc4cfae395ca0f96a39b83841984e2b0d9edf8017ac420105c4b13da44a7"
+  "version": "3.15.1-rust.1",
+  "notes": "Matches Grippy 3.15.1. A settings copy on a drive that isn't connected is never replaced by default settings. Started next to another program's Data folder, the preview says so and changes nothing. A game's shortcuts come back after Ctrl+Alt+Del.",
+  "zip": "Grippy-Rust-3.15.1-rust.1-portable.zip",
+  "sha256": "a5d888b142393fa931aee4ae58f9c9da483bab9ae8aceeeb18dccfdc52fef9c2"
 }
